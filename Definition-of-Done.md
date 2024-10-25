@@ -1,1 +1,1 @@
-- [] Changes merged to `develop`
+- [ ] Changes merged to `develop`
